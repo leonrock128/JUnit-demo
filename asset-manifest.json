@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "//Social_Media_FullStack/static/css/main.abd1b501.css",
+    "main.js": "//Social_Media_FullStack/static/js/main.77c68b3b.js",
+    "index.html": "//Social_Media_FullStack/index.html",
+    "main.abd1b501.css.map": "//Social_Media_FullStack/static/css/main.abd1b501.css.map",
+    "main.77c68b3b.js.map": "//Social_Media_FullStack/static/js/main.77c68b3b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.abd1b501.css",
+    "static/js/main.77c68b3b.js"
+  ]
+}
